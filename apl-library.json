@@ -1,0 +1,20 @@
+{
+  "name": "odoo_workspaces",
+  "package": "odoo-workspaces",
+  "version": "1.0.0",
+  "title": "مكتبة odoo_workspaces — مكتبة ow للغة APL للغة APL",
+  "description": "مكتبة ow للغة APL. كلمات عربية للغة APL تلف حزمة ow.",
+  "entry": "odoo_workspaces_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "odoo-workspaces"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "odoo_workspaces"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-odoo_workspaces"
+}
